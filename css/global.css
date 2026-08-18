@@ -95,6 +95,15 @@ button:active {
 /* ── Section spacing ── */
 .section-pad { padding-top: clamp(6rem,9vw,12rem); padding-bottom: clamp(6rem,9vw,12rem); }
 
+/* ── Legal pages ── */
+.legal-content { max-width: 76rem; }
+.legal-updated { font-size: 1.4rem; color: var(--dark); margin-bottom: 4rem; }
+.legal-block { margin-bottom: 4rem; }
+.legal-block h2 { font-size: clamp(2rem,2.4vw,2.8rem); font-weight: 600; color: var(--dark); margin-bottom: 1.6rem; letter-spacing: -0.01em; }
+.legal-block p { font-size: 1.6rem; line-height: 1.7; color: var(--dark); margin-bottom: 1.2rem; }
+.legal-block ul { padding-left: 2rem; margin-bottom: 1.2rem; }
+.legal-block ul li { font-size: 1.6rem; line-height: 1.7; color: var(--dark); list-style: disc; margin-bottom: 0.6rem; }
+
 /* ── Toast notification ── */
 #toast {
   position: fixed; bottom: 3.2rem; left: 50%; transform: translateX(-50%) translateY(1.2rem);
@@ -276,6 +285,8 @@ button:active {
 }
 .navbar-links a:hover { color: var(--white); }
 .navbar-book {
+  display: inline-flex;
+  align-items: center;
   font-size: 1.4rem;
   font-weight: 600;
   padding: 0.8rem 2rem;
@@ -286,6 +297,8 @@ button:active {
   transition: background-color 0.2s;
 }
 .navbar-book:hover { background-color: #d0cec9; }
+.navbar-links a.navbar-book,
+.mobile-menu a.navbar-book { color: var(--dark); }
 
 /* Hamburger */
 .hamburger {
@@ -359,42 +372,44 @@ button:active {
   padding: 4rem 0;
 }
 .footer-inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 4rem;
   max-width: var(--max-w);
   margin: 0 auto;
   padding-left: var(--px);
   padding-right: var(--px);
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 2.4rem;
 }
-@media (min-width: 640px) {
-  .footer-inner { align-items: center; }
+@media (max-width: 640px) {
+  .footer-inner { grid-template-columns: 1fr; gap: 3.2rem; }
 }
-.footer-left { display: flex; flex-direction: column; gap: 0.8rem; }
+.footer-col { display: flex; flex-direction: column; gap: 1.2rem; }
+.footer-col-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--white);
+}
 .footer-logo {
   font-size: 2.4rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--white);
 }
+.footer-tagline { font-size: 1.3rem; color: var(--white); max-width: 32rem; }
 .footer-copy {
   font-size: 1.2rem;
   color: var(--white);
 }
-.footer-links {
-  display: flex;
-  align-items: center;
-  gap: 1.6rem;
-}
-.footer-links a {
+.footer-col a {
   font-size: 1.4rem;
   color: var(--white);
   transition: color 0.15s;
 }
-.footer-links a:hover { color: var(--white); }
-.footer-gh {
+.footer-col a:hover { color: var(--white); }
+.footer-social { display: flex; gap: 1.2rem; }
+.footer-icon {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -405,7 +420,18 @@ button:active {
   color: var(--white);
   transition: background-color 0.2s, color 0.2s;
 }
-.footer-gh:hover { background-color: var(--white); color: var(--dark); }
+.footer-icon:hover { background-color: var(--white); color: var(--dark); }
+.footer-legal { border-top: 1px solid var(--border-dark); margin-top: 3.2rem; }
+.footer-legal-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 2rem var(--px) 0;
+  display: flex;
+  gap: 1.6rem;
+  font-size: 1.3rem;
+}
+.footer-legal-inner a { color: var(--white); transition: color 0.15s; }
+.footer-legal-inner a:hover { color: var(--white); }
 
 /* ════════════════════════════════
    CTA SECTION
@@ -430,6 +456,13 @@ button:active {
   letter-spacing: -0.04em;
   color: var(--dark);
   line-height: 1;
+}
+.cta-mailto {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--dark);
+  text-decoration: underline;
 }
 .cta-btn {
   align-self: flex-start;
