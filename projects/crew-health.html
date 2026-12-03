@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="index, follow, noimageindex, noai, noimageai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crew Health Monitor | Anantojo Mendan</title>
+  <meta name="description" content="Crew Health Monitor: an offline astronaut self-check app with a tappable body map, 7-day trends, rule-based alerts, camera heart-rate scan and first-aid guides. NASA Space Apps Challenge 2026." />
+  <link rel="canonical" href="https://anansportfolio.work/projects/crew-health.html" />
+  <meta property="og:title" content="Crew Health Monitor | Anantojo Mendan" />
+  <meta property="og:description" content="Crew Health Monitor: an offline astronaut self-check app with a tappable body map, 7-day trends, rule-based alerts, camera heart-rate scan and first-aid guides. NASA Space Apps Challenge 2026." />
+  <meta property="og:url" content="https://anansportfolio.work/projects/crew-health.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://anansportfolio.work/crew-health/body.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Crew Health Monitor | Anantojo Mendan" />
+  <meta name="twitter:description" content="Crew Health Monitor: an offline astronaut self-check app with a tappable body map, 7-day trends, rule-based alerts, camera heart-rate scan and first-aid guides. NASA Space Apps Challenge 2026." />
+  <meta name="twitter:image" content="https://anansportfolio.work/crew-health/body.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/case-study.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Crew Health Monitor",
+    "description": "Crew Health Monitor: an offline astronaut self-check app with a tappable body map, 7-day trends, rule-based alerts, camera heart-rate scan and first-aid guides. NASA Space Apps Challenge 2026.",
+    "url": "https://anansportfolio.work/projects/crew-health.html",
+    "image": "https://anansportfolio.work/crew-health/body.png",
+    "creator": { "@type": "Person", "name": "Anantojo Mendan", "url": "https://anansportfolio.work/" },
+    "keywords": "NASA Space Apps, Health Monitoring, rPPG, Web App, Accessibility, Hackathon"
+  }
+  </script>
+</head>
+<body data-theme="crew">
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="../index.html" class="nav-logo">anan<span>.</span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <nav class="nav-links">
+      <a href="../work.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="mailto:anantojo.mendan05@gmail.com">Email</a>
+      <a href="../resume/Anantojo-Mendan-CV.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Download CV</a>
+    </nav>
+  </div>
+</header>
+<div id="lightbox"><button id="lightbox-close" aria-label="Close">&#10005;</button><img alt="" /></div>
+
+<main>
+  <!-- Hero -->
+  <section class="cs-hero">
+    <div class="container">
+      <div class="cs-hero-inner">
+        <a href="../work.html" class="cs-back">&#8592; Back</a>
+        <span class="cs-cat scramble">Software / Competition</span>
+        <h1 class="cs-title split">Crew Health Monitor</h1>
+        <p class="cs-subtitle">Astronaut Self-Check App</p>
+        <div class="cs-meta-pills">
+          <span class="cs-meta-pill">Developer</span>
+          <span class="cs-meta-pill">Team Ad Astra Abyssosque</span>
+          <span class="cs-meta-pill">NASA Space Apps 2026</span>
+        </div>
+      </div>
+      <div class="cs-banner">
+        <img src="../crew-health/body.png" alt="Crew Health Monitor body map with heart rate, blood pressure, mood and bone estimate" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Body -->
+  <section class="cs-body">
+    <div class="container cs-body-inner">
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">At a Glance</span>
+        <div class="cs-metric-grid">
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">6</span>
+            <span class="cs-metric-label">Health Indicators</span>
+            <span class="cs-metric-sub">on a tappable body map</span>
+          </div>
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">0</span>
+            <span class="cs-metric-label">Installs Needed</span>
+            <span class="cs-metric-sub">runs offline, no internet</span>
+          </div>
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">3</span>
+            <span class="cs-metric-label">Quick Aid Guides</span>
+            <span class="cs-metric-sub">CPR, EpiPen, choking</span>
+          </div>
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">110</span>
+            <span class="cs-metric-label">BPM Metronome</span>
+            <span class="cs-metric-sub">for CPR compressions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Overview</span>
+        <h2 class="cs-block-title">What is it?</h2>
+        <div class="cs-overview-grid">
+          <p class="cs-overview-text">An astronaut self-check app built for the NASA Space Apps Challenge 2026 brief &ldquo;Create Health Monitoring Software for Astronauts on Space Missions&rdquo;. A tappable body map shows six indicators at a glance, a camera scan reads heart rate from the face, and every reading comes with plain-language guidance and its source.</p>
+          <div class="cs-overview-img">
+            <img src="../crew-health/mobile.png" alt="Crew Health Monitor on a phone with bottom tabs" data-lightbox />
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">The Problem</span>
+        <h2 class="cs-block-title">What needed solving?</h2>
+        <p class="cs-problem-text">On a long mission there is no clinic down the hall. Crew have to notice early signs themselves, from heart rate to sleep to bone loss, and know what to do when a reading is off. Medical tools built for doctors bury that in charts; a crew member needs a quick answer and a clear next step.</p>
+        <blockquote class="cs-blockquote">Far from a doctor, the first check has to be your own.</blockquote>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Process</span>
+        <h2 class="cs-block-title">How it was built</h2>
+        <div class="cs-process">
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">01</div>
+              <span class="cs-process-label">Spec</span>
+              <span class="cs-process-desc">Pick indicators and rule-based ranges with the team</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">02</div>
+              <span class="cs-process-label">Body Map</span>
+              <span class="cs-process-desc">Tappable figure with status shown by colour and glyph</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">03</div>
+              <span class="cs-process-label">Camera Scan</span>
+              <span class="cs-process-desc">On-device heart rate from the face, fully offline</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">04</div>
+              <span class="cs-process-label">Guidance</span>
+              <span class="cs-process-desc">Cards that cite AHA, MedlinePlus and NASA sources</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">05</div>
+              <span class="cs-process-label">Quick Aid</span>
+              <span class="cs-process-desc">CPR with metronome and microgravity note, EpiPen, choking</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">06</div>
+              <span class="cs-process-label">Polish</span>
+              <span class="cs-process-desc">Responsive phone to desktop, WCAG AA contrast</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Solution</span>
+        <h2 class="cs-block-title">What was built</h2>
+        <p class="cs-solution-text">Five tabs (Body, Scan, Trends, Learn, Check-in) plus a First aid button on every screen. Readings are judged against rule-based ranges and raise an alert when they cross a line. The heart-rate scan runs remote photoplethysmography (rPPG) on the device with a vendored model, so nothing leaves the station. The layout moves from bottom tabs on a phone to a sidebar on desktop, with 44 px touch targets and status shown by both glyph and colour.</p>
+        <div class="cs-solution-img">
+          <img src="../crew-health/body.png" alt="Body screen with heart rate detail panel" data-lightbox />
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Gallery</span>
+        <h2 class="cs-block-title">Screens</h2>
+        <div class="cs-gallery-grid">
+          <figure class="cs-gallery-figure">
+            <img src="../crew-health/body.png" alt="Desktop body map" class="cs-gallery-img" data-lightbox />
+            <figcaption class="cs-gallery-caption">Desktop: body map with detail panel and sourced guidance</figcaption>
+          </figure>
+          <figure class="cs-gallery-figure">
+            <img src="../crew-health/mobile.png" alt="Phone layout" class="cs-gallery-img" data-lightbox />
+            <figcaption class="cs-gallery-caption">Phone: the same app with bottom tabs</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Technology</span>
+        <h2 class="cs-block-title">Why these technologies?</h2>
+        <div class="cs-tech-wrap">
+          <table class="cs-tech-table">
+            <thead><tr><th>Technology</th><th>Why we chose it</th><th>Role in system</th></tr></thead>
+            <tbody>
+              <tr><td>Plain HTML / CSS / JS</td><td>No build step and no install, so it runs on any laptop or tablet aboard.</td><td>App</td></tr>
+              <tr><td>VitalLens.js (on-device)</td><td>Reads heart rate from a face video locally, with no cloud call.</td><td>Camera heart rate (rPPG)</td></tr>
+              <tr><td>Browser storage</td><td>Daily check-ins persist on the device with no server.</td><td>Data</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Results</span>
+        <h2 class="cs-block-title">What we achieved</h2>
+        <div class="cs-outcomes-grid">
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Six health indicators with rule-based alerts and 7-day trends</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Live camera heart-rate scan running fully offline</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Guidance cards that cite their medical sources</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Quick Aid guides including CPR with a 110 bpm metronome</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Accessible: AA contrast, 44 px targets, status never shown by colour alone</p></div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Stack</span>
+        <h2 class="cs-block-title">Technologies used</h2>
+        <div class="cs-stack">
+          <span class="cs-stack-chip">HTML</span>
+          <span class="cs-stack-chip">CSS</span>
+          <span class="cs-stack-chip">JavaScript</span>
+          <span class="cs-stack-chip">VitalLens.js</span>
+          <span class="cs-stack-chip">rPPG</span>
+        </div>
+      </div>
+
+
+      <!-- Team -->
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Team</span>
+        <h2 class="cs-block-title">Team Ad Astra Abyssosque</h2>
+        <div class="cs-team">
+        <div class="collab-grid">
+          <a class="collab" href="https://github.com/tojosenpai05" target="_blank" rel="noopener noreferrer"><img src="../about-portrait.jpg" alt="" width="64" height="64" loading="lazy" /><div><b>Anan (me)</b><span>@tojosenpai05</span><small>Developer</small></div></a>
+          <a class="collab" href="https://github.com/arisyasyahirah" target="_blank" rel="noopener noreferrer"><img src="../people/avatars/arisyasyahirah.jpg" alt="" width="64" height="64" loading="lazy" /><div><b>arisyasyahirah</b><span>@arisyasyahirah</span><small>Teammate</small></div></a>
+          <a class="collab" href="https://github.com/Sora1206" target="_blank" rel="noopener noreferrer"><img src="../people/avatars/Sora1206.jpg" alt="" width="64" height="64" loading="lazy" /><div><b>sora</b><span>@Sora1206</span><small>Teammate</small></div></a>
+          </div>
+        </div><p class="cs-team-note">NASA Space Apps Challenge 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Next Project -->
+  <section class="cs-next">
+    <div class="container">
+      <div class="cs-next-inner">
+        <span class="cs-next-label">Up next</span>
+        <h2 class="cs-next-title">AiBin</h2>
+        <p class="cs-next-subtitle">Autonomous Waste Segregation Bin</p>
+        <a href="aibin.html" class="cs-next-btn">View case study &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-band" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div>
+          <h2 class="h2">Hiring an engineering intern?</h2>
+          <p>I'm studying Electrical &amp; Electronic Engineering at Swinburne Sarawak and I'm open to internships and graduate roles. Email is the fastest way to reach me.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:anantojo.mendan05@gmail.com" class="btn btn-primary">Email me</a>
+          <a href="../resume/Anantojo-Mendan-CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
+          <a href="https://linkedin.com/in/anantojo-mendan-91b54942a" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>&copy; <span data-year></span> Anantojo Mendan &middot; Sarawak, Malaysia</span>
+    <nav class="footer-links">
+      <a href="https://github.com/tojosenpai05" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/anantojo-mendan-91b54942a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrambleTextPlugin.min.js" integrity="sha384-UHVs9mYuuHHEbb0uaj7lbTD4NacAS/SojrIA22Suvx/scxF+a/RqCKE6+N5y7KV7" crossorigin="anonymous"></script>
+<script src="../js/main.js"></script>
+<script src="../js/motion.js"></script>
+<script src="../js/case-study.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Only the public site gets deployed. Everything below stays in the repo but is never served.
+CLAUDE.md
+*.md
+.env*
+package.json
+package-lock.json
+node_modules/
+supabase/
+scripts/
+temp/
+hero/
+js/supabase-*.js
+.gitignore
+.vercelignore
+.wm-done.json

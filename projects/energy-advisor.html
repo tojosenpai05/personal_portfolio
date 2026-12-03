@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="index, follow, noimageindex, noai, noimageai" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energy Advisor | Anantojo Mendan</title>
+  <meta name="description" content="Energy Advisor: smart-plug readings feed a server that learns each appliance&#x27;s normal, flags faults and prices them under Sarawak Energy&#x27;s band tariff. AI Hackerdorm (Dormathon) 2026." />
+  <link rel="canonical" href="https://anansportfolio.work/projects/energy-advisor.html" />
+  <meta property="og:title" content="Energy Advisor | Anantojo Mendan" />
+  <meta property="og:description" content="Energy Advisor: smart-plug readings feed a server that learns each appliance&#x27;s normal, flags faults and prices them under Sarawak Energy&#x27;s band tariff. AI Hackerdorm (Dormathon) 2026." />
+  <meta property="og:url" content="https://anansportfolio.work/projects/energy-advisor.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://anansportfolio.work/energy-advisor/dashboard.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Energy Advisor | Anantojo Mendan" />
+  <meta name="twitter:description" content="Energy Advisor: smart-plug readings feed a server that learns each appliance&#x27;s normal, flags faults and prices them under Sarawak Energy&#x27;s band tariff. AI Hackerdorm (Dormathon) 2026." />
+  <meta name="twitter:image" content="https://anansportfolio.work/energy-advisor/dashboard.png" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/case-study.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Energy Advisor",
+    "description": "Energy Advisor: smart-plug readings feed a server that learns each appliance&#x27;s normal, flags faults and prices them under Sarawak Energy&#x27;s band tariff. AI Hackerdorm (Dormathon) 2026.",
+    "url": "https://anansportfolio.work/projects/energy-advisor.html",
+    "image": "https://anansportfolio.work/energy-advisor/dashboard.png",
+    "creator": { "@type": "Person", "name": "Anantojo Mendan", "url": "https://anansportfolio.work/" },
+    "keywords": "IoT, Anomaly Detection, Predictive Model, Python, Smart Plug, Sarawak Energy, Hackathon"
+  }
+  </script>
+</head>
+<body data-theme="energy">
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="../index.html" class="nav-logo">anan<span>.</span></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <nav class="nav-links">
+      <a href="../work.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="mailto:anantojo.mendan05@gmail.com">Email</a>
+      <a href="../resume/Anantojo-Mendan-CV.pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Download CV</a>
+    </nav>
+  </div>
+</header>
+<div id="lightbox"><button id="lightbox-close" aria-label="Close">&#10005;</button><img alt="" /></div>
+
+<main>
+  <!-- Hero -->
+  <section class="cs-hero">
+    <img class="cs-mascot" src="../energy-advisor/mascot.svg" alt="" aria-hidden="true" />
+    <div class="container">
+      <div class="cs-hero-inner">
+        <a href="../work.html" class="cs-back">&#8592; Back</a>
+        <span class="cs-cat scramble">IoT &amp; AI / Hackathon</span>
+        <h1 class="cs-title split">Energy Advisor</h1>
+        <p class="cs-subtitle">Per-Appliance Home Energy Advisor</p>
+        <div class="cs-meta-pills">
+          <span class="cs-meta-pill">Developer</span>
+          <span class="cs-meta-pill">AI Hackerdorm 2026</span>
+          <span class="cs-meta-pill">Track 1: Predictive Model</span>
+        </div>
+        <a href="https://energy-advisor-wvkg.onrender.com" class="cs-next-btn" target="_blank" rel="noopener noreferrer">Open live demo &#8594;</a>
+      </div>
+      <div class="cs-banner">
+        <img src="../energy-advisor/dashboard.png" alt="Energy Advisor landing page: know which appliance is costing you" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Body -->
+  <section class="cs-body">
+    <div class="container cs-body-inner">
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">At a Glance</span>
+        <div class="cs-metric-grid">
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">66/120</span>
+            <span class="cs-metric-label">Faults Caught</span>
+            <span class="cs-metric-sub">on a held-out year of real recordings</span>
+          </div>
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">7</span>
+            <span class="cs-metric-label">Caught by a Fixed Limit</span>
+            <span class="cs-metric-sub">the usual approach, same test</span>
+          </div>
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">4.8%</span>
+            <span class="cs-metric-label">Bill Estimate Error</span>
+            <span class="cs-metric-sub">by day 20 of the month</span>
+          </div>
+          <div class="cs-metric-card">
+            <span class="cs-metric-val">38</span>
+            <span class="cs-metric-label">Automated Tests</span>
+            <span class="cs-metric-sub">Python standard library only</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Overview</span>
+        <h2 class="cs-block-title">What is it?</h2>
+        <div class="cs-overview-grid">
+          <p class="cs-overview-text">A home energy advisor for Sarawak households. A smart plug on each appliance reports its power over HTTP; the server learns what is normal for that appliance, raises an alert when it is not, prices the problem under Sarawak Energy's band tariff, and tells you what to change to hit the bill you want.</p>
+          <div class="cs-overview-img">
+            <img src="../energy-advisor/alert.png" alt="Water heater alert: on at an unusual time, with its cost" data-lightbox />
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">The Problem</span>
+        <h2 class="cs-block-title">What needed solving?</h2>
+        <p class="cs-problem-text">Sarawak Energy bills a household one rate for every unit in the month, set by the band the total lands in, so one unit over a band line re-prices the whole bill: 300 kWh costs RM 75.00, 301 kWh costs RM 81.27. Yet the bill arrives as a single number. It never says which appliance moved it, or what to change before the month ends.</p>
+        <blockquote class="cs-blockquote">One unit over the line, and the whole month gets dearer.</blockquote>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Process</span>
+        <h2 class="cs-block-title">How it was built</h2>
+        <div class="cs-process">
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">01</div>
+              <span class="cs-process-label">Tariff Rule</span>
+              <span class="cs-process-desc">Reproduce Sarawak Energy's three published examples to the cent</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">02</div>
+              <span class="cs-process-label">IoT Contract</span>
+              <span class="cs-process-desc">Pairing and readings over plain HTTP + JSON, like real plugs</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">03</div>
+              <span class="cs-process-label">Simulated House</span>
+              <span class="cs-process-desc">Plugs replay real appliance recordings, reach the server only over HTTP</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">04</div>
+              <span class="cs-process-label">Detection</span>
+              <span class="cs-process-desc">Per-appliance statistics plus a hand-written autoencoder</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">05</div>
+              <span class="cs-process-label">Evaluation</span>
+              <span class="cs-process-desc">Tune on year 1 of real recordings, report on year 2</span>
+            </div>
+            <div class="cs-process-arrow">&#8594;</div>
+          </div>
+          <div class="cs-process-item">
+            <div class="cs-process-step">
+              <div class="cs-process-node">06</div>
+              <span class="cs-process-label">Deploy</span>
+              <span class="cs-process-desc">Live demo with app, house simulation and 38 tests</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Solution</span>
+        <h2 class="cs-block-title">What was built</h2>
+        <p class="cs-solution-text">Two programs that only talk over HTTP: the product, which knows no appliances until a plug pairs, and a simulated house whose plugs replay real recordings. Each alert names its kind (not reporting, on at an unusual time, drawing more power than usual), waits until the finding persists, costs it in RM per month through the tariff bands, and explains it in plain words. The advisor takes a target bill and returns a cut plan per appliance.</p>
+        <div class="cs-solution-img">
+          <img src="../energy-advisor/house.png" alt="House simulation: one card per appliance with plug state, switch and power slider" data-lightbox />
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Gallery</span>
+        <h2 class="cs-block-title">Screens</h2>
+        <div class="cs-gallery-grid">
+          <figure class="cs-gallery-figure">
+            <img src="../energy-advisor/alert.png" alt="Appliance alert with power chart" class="cs-gallery-img" data-lightbox />
+            <figcaption class="cs-gallery-caption">An alert, explained and priced</figcaption>
+          </figure>
+          <figure class="cs-gallery-figure">
+            <img src="../energy-advisor/advisor.png" alt="Advisor page with a target bill and cut plan" class="cs-gallery-img" data-lightbox />
+            <figcaption class="cs-gallery-caption">Pick a target bill, get a cut per appliance</figcaption>
+          </figure>
+          <figure class="cs-gallery-figure">
+            <img src="../energy-advisor/house.png" alt="Simulated house with smart plugs" class="cs-gallery-img" data-lightbox />
+            <figcaption class="cs-gallery-caption">The simulated house standing in for real smart plugs</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Technology</span>
+        <h2 class="cs-block-title">Why these technologies?</h2>
+        <div class="cs-tech-wrap">
+          <table class="cs-tech-table">
+            <thead><tr><th>Technology</th><th>Why we chose it</th><th>Role in system</th></tr></thead>
+            <tbody>
+              <tr><td>Python standard library</td><td>Nothing to install, so judges could run it in one command and the demo server stays tiny.</td><td>Server &amp; detection</td></tr>
+              <tr><td>Hand-written autoencoder</td><td>Catches patterns the named statistical checks did not anticipate, without a heavy ML framework.</td><td>Anomaly detection</td></tr>
+              <tr><td>HTTP + JSON</td><td>The same calls a real power-monitoring plug would make: a pairing beacon and one reading per minute.</td><td>IoT data path</td></tr>
+              <tr><td>Render</td><td>Free hosting for the live demo.</td><td>Deployment</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Results</span>
+        <h2 class="cs-block-title">What we achieved</h2>
+        <div class="cs-outcomes-grid">
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Caught 66 of 120 injected faults on held-out real recordings, versus 7 for a fixed watt limit</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Month-end bill estimate within 4.8% by day 20 on a real household</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Tariff code matches Sarawak Energy's published examples to the cent</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Every alert costed in RM per month and explained in plain language</p></div>
+          <div class="cs-outcome-item"><span class="cs-outcome-check">&#10003;</span><p class="cs-outcome-text">Deployed as a live demo with 38 automated tests</p></div>
+        </div>
+      </div>
+
+      <div class="cs-block reveal">
+        <span class="cs-block-label">Stack</span>
+        <h2 class="cs-block-title">Technologies used</h2>
+        <div class="cs-stack">
+          <span class="cs-stack-chip">Python</span>
+          <span class="cs-stack-chip">Autoencoder</span>
+          <span class="cs-stack-chip">Statistics</span>
+          <span class="cs-stack-chip">HTTP / JSON</span>
+          <span class="cs-stack-chip">IoT</span>
+          <span class="cs-stack-chip">Render</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Next Project -->
+  <section class="cs-next">
+    <div class="container">
+      <div class="cs-next-inner">
+        <span class="cs-next-label">Up next</span>
+        <h2 class="cs-next-title">Crew Health Monitor</h2>
+        <p class="cs-next-subtitle">Astronaut Self-Check App</p>
+        <a href="crew-health.html" class="cs-next-btn">View case study &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-band" id="contact">
+    <div class="container">
+      <div class="contact-card reveal">
+        <div>
+          <h2 class="h2">Hiring an engineering intern?</h2>
+          <p>I'm studying Electrical &amp; Electronic Engineering at Swinburne Sarawak and I'm open to internships and graduate roles. Email is the fastest way to reach me.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:anantojo.mendan05@gmail.com" class="btn btn-primary">Email me</a>
+          <a href="../resume/Anantojo-Mendan-CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV</a>
+          <a href="https://linkedin.com/in/anantojo-mendan-91b54942a" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>&copy; <span data-year></span> Anantojo Mendan &middot; Sarawak, Malaysia</span>
+    <nav class="footer-links">
+      <a href="https://github.com/tojosenpai05" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/anantojo-mendan-91b54942a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="../terms.html">Terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" integrity="sha384-e98MX/fxZrUXA/6T+aCptryLfHgR2FpEmWxDbbPloHT0Qg79dEXKdLJ/iwD2lzxs" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrambleTextPlugin.min.js" integrity="sha384-UHVs9mYuuHHEbb0uaj7lbTD4NacAS/SojrIA22Suvx/scxF+a/RqCKE6+N5y7KV7" crossorigin="anonymous"></script>
+<script src="../js/main.js"></script>
+<script src="../js/motion.js"></script>
+<script src="../js/case-study.js"></script>
+</body>
+</html>
